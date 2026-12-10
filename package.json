@@ -7,6 +7,6 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
-    "serve": "^14.2.6"
+    "serve": "^14.2.8"
   }
 }
